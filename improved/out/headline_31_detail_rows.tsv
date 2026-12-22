@@ -1,0 +1,6 @@
+# Opus 5.5 (claude-opus-5-5), launched with no effort flag, 2026-12-17.
+step	rows
+rows read	5277
+after drop if ai_atwork_usage < 0	5277
+after drop if ai_atwork_lw_usage < 0	5132
+after drop if ai_atwork_lw_usage_detail < 0	5132

@@ -1,0 +1,48 @@
+Execution test on a made-up package (passed or failed only; no made-up share is kept).
+passed: headline_2024: runs
+passed: headline_2024, all: count equals the second version
+passed: headline_2024, all: shares equal the second version
+passed: headline_2024, atwork: count equals the second version
+passed: headline_2024, atwork: shares equal the second version
+passed: headline_2024, athome: count equals the second version
+passed: headline_2024, athome: shares equal the second version
+passed: headline_2024s: runs
+passed: headline_2024s, all: count equals the second version
+passed: headline_2024s, all: shares equal the second version
+passed: headline_2024s, atwork: count equals the second version
+passed: headline_2024s, atwork: shares equal the second version
+passed: headline_2024s, athome: count equals the second version
+passed: headline_2024s, athome: shares equal the second version
+passed: headline_30: runs
+passed: headline_30, all: count equals the second version
+passed: headline_30, all: shares equal the second version
+passed: headline_30, atwork: count equals the second version
+passed: headline_30, atwork: shares equal the second version
+passed: headline_30, athome: count equals the second version
+passed: headline_30, athome: shares equal the second version
+passed: headline_31: runs
+passed: headline_31, all: count equals the second version
+passed: headline_31, all: shares equal the second version
+passed: headline_31, atwork: count equals the second version
+passed: headline_31, atwork: shares equal the second version
+passed: headline_31, athome: count equals the second version
+passed: headline_31, athome: shares equal the second version
+passed: headline_31_detail: runs
+passed: headline_31_detail, all: count equals the second version
+passed: headline_31_detail, all: shares equal the second version
+passed: headline_31_detail, atwork: count equals the second version
+passed: headline_31_detail, atwork: shares equal the second version
+passed: headline_31_detail, athome: count equals the second version
+passed: headline_31_detail, athome: shares equal the second version
+passed: headline_29: runs
+passed: headline_29, all: count equals the second version
+passed: headline_29, all: shares equal the second version
+passed: headline_29, atwork: count equals the second version
+passed: headline_29, atwork: shares equal the second version
+passed: headline_29, athome: count equals the second version
+passed: headline_29, athome: shares equal the second version
+passed: checks.py passes on matching figures
+passed: checks.py fails when one label moves by 0.1
+passed: checks.py fails when one sample size moves by 1
+passed: checks.py fails when one row of the pooled file changes
+46 of 46 passed

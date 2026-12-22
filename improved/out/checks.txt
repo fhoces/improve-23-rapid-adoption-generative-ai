@@ -1,0 +1,72 @@
+Opus 5.5 (claude-opus-5-5), launched with no effort flag, 2026-12-17.
+Checks of the translation against the authors' shipped figures and sample-size files.
+Format: run, sample, quantity: ours (unrounded) | theirs (printed) | verdict
+
+headline_2024, Overall, intensity 3: 10.4786 | 10.5 | match
+headline_2024, Overall, intensity 2: 26.6565 | 26.7 | match
+headline_2024, Overall, intensity 1: 8.3479 | 8.3 | match
+headline_2024, Overall, total: 45.4830 | 45.5 | match
+headline_2024, For Work, intensity 3: 10.5786 | 10.6 | match
+headline_2024, For Work, intensity 2: 16.6898 | 16.7 | match
+headline_2024, For Work, intensity 1: 4.8582 | 4.9 | match
+headline_2024, For Work, total: 32.1267 | 32.1 | match
+headline_2024, Outside of Work, intensity 3: 5.6462 | 5.6 | match
+headline_2024, Outside of Work, intensity 2: 24.7133 | 24.7 | match
+headline_2024, Outside of Work, intensity 1: 7.3051 | 7.3 | match
+headline_2024, Outside of Work, total: 37.6646 | 37.7 | match
+headline_2024, N athome: 9726 | 9726 | match
+headline_2024, N atwork: 6935 | 6935 | match
+
+headline_30, Overall, intensity 3: 12.0527 | 12.1 | match
+headline_30, Overall, intensity 2: 24.0059 | 24.0 | match
+headline_30, Overall, intensity 1: 8.5606 | 8.6 | match
+headline_30, Overall, total: 44.6192 | 44.6 | match
+headline_30, For Work, intensity 3: 12.1023 | 12.1 | match
+headline_30, For Work, intensity 2: 16.0917 | 16.1 | match
+headline_30, For Work, intensity 1: 5.0773 | 5.1 | match
+headline_30, For Work, total: 33.2713 | 33.3 | match
+headline_30, Outside of Work, intensity 3: 6.8848 | 6.9 | match
+headline_30, Outside of Work, intensity 2: 21.7673 | 21.8 | match
+headline_30, Outside of Work, intensity 1: 7.3778 | 7.4 | match
+headline_30, Outside of Work, total: 36.0299 | 36.0 | match
+headline_30, N athome: 4704 | 4704 | match
+headline_30, N atwork: 3238 | 3238 | match
+
+headline_31_detail, Overall, intensity 4: 8.9226 | 8.9 | match
+headline_31_detail, Overall, intensity 3: 15.9006 | 15.9 | match
+headline_31_detail, Overall, intensity 2: 13.3761 | 13.4 | match
+headline_31_detail, Overall, intensity 1: 8.1377 | 8.1 | match
+headline_31_detail, Overall, total: 46.3369 | 46.3 | match
+headline_31_detail, For Work, intensity 4: 9.0901 | 9.1 | match
+headline_31_detail, For Work, intensity 3: 9.5669 | 9.6 | match
+headline_31_detail, For Work, intensity 2: 7.7073 | 7.7 | match
+headline_31_detail, For Work, intensity 1: 4.6442 | 4.6 | match
+headline_31_detail, For Work, total: 31.0084 | 31.0 | match
+headline_31_detail, Outside of Work, intensity 4: 4.4217 | 4.4 | match
+headline_31_detail, Outside of Work, intensity 3: 13.9430 | 13.9 | match
+headline_31_detail, Outside of Work, intensity 2: 13.6826 | 13.7 | match
+headline_31_detail, Outside of Work, intensity 1: 7.2333 | 7.2 | match
+headline_31_detail, Outside of Work, total: 39.2806 | 39.3 | match
+headline_31_detail, N athome: 5022 | 5022 | match
+headline_31_detail, N atwork: 3697 | 3697 | match
+
+headline_29, Overall, intensity 3: 14.4624 | 14.5 | match
+headline_29, Overall, intensity 2: 21.6068 | 21.6 | match
+headline_29, Overall, intensity 1: 7.7971 | 7.8 | match
+headline_29, Overall, total: 43.8663 | 43.9 | match
+headline_29, For Work, intensity 3: 14.2131 | 14.2 | match
+headline_29, For Work, intensity 2: 14.7056 | 14.7 | match
+headline_29, For Work, intensity 1: 4.0044 | 4.0 | match
+headline_29, For Work, total: 32.9231 | 32.9 | match
+headline_29, Outside of Work, intensity 3: 9.7976 | 9.8 | match
+headline_29, Outside of Work, intensity 2: 19.8023 | 19.8 | match
+headline_29, Outside of Work, intensity 1: 7.3230 | 7.3 | match
+headline_29, Outside of Work, total: 36.9229 | 36.9 | match
+headline_29, N athome: 2351 | 2351 | match
+headline_29, N atwork: 1573 | 1573 | match
+
+MAIN OUTPUT (pooled Overall share, percent): ours 45.4830 | theirs 45.5 | difference -0.037 percent of the published value | rounds to 45.5 | match (rounds to 45.5)
+wave 31 totals, plain against detail variables: [46.3369, 31.0084, 39.2806] | [46.3369, 31.0084, 39.2806] | equal
+append of waves 30 and 31 against shipped ai_wave2024_wgts.dta: rows 10241 | 10241; columns compared emp_simple, ai_atwork_usage, ai_atwork_lw_usage, ai_atwork_lw_usage_detail, ai_athome_usage, ai_athome_lw_usage, ai_athome_lw_usage_detail, wgt5, wave, pid: identical
+
+ALL CHECKS PASS

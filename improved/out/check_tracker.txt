@@ -1,0 +1,29 @@
+Claude Opus 5.6 (claude-opus-5-6), second check of 2026-12-21.
+Our per-wave shares against the authors' public tracker series (percent). Match: equal within 0.000002 (our tables keep six decimals).
+wave, sample, kind: ours | theirs | verdict
+
+30, all, any use: 44.619204 | 44.619203 | match
+30, all, last week: 36.058637 | 36.058636 | match
+30, all, every day: 12.052750 | 12.052750 | match
+30, atwork, any use: 33.271283 | 33.271283 | match
+30, atwork, last week: 28.194003 | 28.194003 | match
+30, atwork, every day: 12.102261 | 12.102261 | match
+30, athome, any use: 36.029873 | 36.029873 | match
+30, athome, last week: 28.652035 | 28.652035 | match
+30, athome, every day: 6.884756 | 6.884756 | match
+31, all, any use: 46.336948 | 46.336949 | match
+31, all, last week: 38.199236 | 38.199237 | match
+31, all, every day: 8.922570 | 8.922570 | match
+31, atwork, any use: 31.008438 | 31.008439 | match
+31, atwork, last week: 26.364246 | 26.364247 | match
+31, atwork, every day: 9.090076 | 9.090076 | match
+31, athome, any use: 39.280591 | 39.280591 | match
+31, athome, last week: 32.047320 | 32.047320 | match
+31, athome, every day: 4.421738 | 4.421738 | match
+
+weight on August that gives the pooled shares, all: 0.49712 to 0.49712 over four intensities | same
+weight on August that gives the pooled shares, atwork: 0.49418 to 0.49418 over four intensities | same
+weight on August that gives the pooled shares, athome: 0.49712 to 0.49712 over four intensities | same
+plain average of the two tracker values, overall: 45.4781 (the paper prints 45.5 for the pooled waves)
+
+ALL CHECKS PASS
