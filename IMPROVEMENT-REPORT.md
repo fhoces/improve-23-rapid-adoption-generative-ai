@@ -5,8 +5,8 @@
 | Study | The Rapid Adoption of Generative AI |
 | Authors | Alexander Bick, Adam Blandin and David J. Deming, 2026 (working paper editions from 2024) |
 | Version used | Management Science 72(10), 8440-8456, https://doi.org/10.1287/mnsc.2025.02523, through its replication package. The article itself was not read (access is restricted). Passages and page numbers are from the October 2025 edition, https://doi.org/10.20955/wp.2024.027 |
-| Census score before | 4 of 7: code not published, as the census records it today. The replication package does hold the authors' Stata code and survey files (see section 2) |
-| Census score after | 6 of 7: the chain runs from processed data and matches the headline; marks "our translation", "processed data" and "matched against the figure in the package, article's Figure 1a not read" |
+| Census score before | 3 of 6: code not published, as the census records it today. The replication package does hold the authors' Stata code and survey files (see section 2) |
+| Census score after | 5 of 6: the chain runs from processed data and matches the headline; marks "our translation", "processed data" and "matched against the figure in the package, article's Figure 1a not read" |
 | Date | 17 December 2026 (searches, code, checks); 21 December 2026 (second check, this report) |
 | Done by | Claude Opus 5.5 (searches, code, checks) and Claude Opus 5.6 (second check, report), under the census project's improvement protocol |
 | Cost | 8.02 dollars at API list prices: 5.89 for the searches, the code and its checks (17 December) and 2.13 for the second check (21 December) |
@@ -15,7 +15,7 @@
 The authors published their survey files and their code, and the code needs Stata, which is licensed software. This work
 translates the part that makes the headline to Python and runs it on the authors' files. It gives 45.48 percent of US
 adults aged 18 to 64 using generative AI, against the published 45.5, so the headline can now be checked with free software.
-This moves the study from 4 to 6 of 7. The run on the authors' files was made once, on 17 December 2026. The package is on a
+This moves the study from 3 to 5 of 6. The run on the authors' files was made once, on 17 December 2026. The package is on a
 disk that was not connected and the publisher's site refuses scripts, so the second check of 21 December worked without it.
 
 ## 2. What the authors published
