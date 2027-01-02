@@ -15,6 +15,8 @@ in `improved/`. It holds none of the authors' materials: no paper, no survey fil
   https://sites.google.com/view/covid-rps/generative-ai.
 - **The authors' replication package** (Stata code, survey files with weights, finished figures): supplemental material of the article, through a
   browser. The publisher's site refuses scripts. The checksum is in `improved/inputs/SOURCES.tsv`.
+  A reader gets it from the journal under the journal's own terms, after a form. Read them first: they allow the use of the package only to
+  verify the main results of the paper. That is the only use made of it here.
 - **The authors' adoption tracker** (result series, no code): https://github.com/ab-econ/genai_adoption_tracker. A plain download, used by
   `improved/code/check_tracker.py`:
   https://raw.githubusercontent.com/ab-econ/genai_adoption_tracker/b9950868/GenAI_All_Series.json
